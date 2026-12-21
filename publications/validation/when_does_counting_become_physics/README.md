@@ -1,6 +1,6 @@
 # Forward check for "Arithmon: When Does Counting Become Physics?"
 
-`Arithmon_forward_check.py` reproduces the electroweak calculations of Appendices B.0 and B.3 of the essay *Arithmon: When Does Counting Become Physics?* (B. de La Fournière, December 2026).
+`Arithmon_forward_check.py` reproduces the electroweak calculations of Appendices B.0 and B.3 of the essay *Arithmon: When Does Counting Become Physics?* (B. de La Fournière, December 2026; [10.5281/zenodo.25492802](https://doi.org/10.5281/zenodo.25492802), [PhilArchive](https://philpapers.org/rec/DELAWD-3)).
 
 It needs Python 3 and the standard library only.
 
