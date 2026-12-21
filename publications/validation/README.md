@@ -4,6 +4,7 @@
 |---|---|---|
 | [`v3.6/`](v3.6/) | The preregistered look-elsewhere test of version 3.6: producer, dataset, preregistration, results, hashes, and the command to rerun it | current |
 | [`v3.6_generators/`](v3.6_generators/) | The scripts that generate the tables of the version 3.6 paper, its LaTeX sources and the generated pages of this repository, with their result files and hashes | current |
+| [`when_does_counting_become_physics/`](when_does_counting_become_physics/) | The standalone electroweak calculation of the essay *Arithmon: When Does Counting Become Physics?* (Appendices B.0 and B.3) | current |
 | [`legacy/v3.3/`](legacy/v3.3/) | The validation pipeline of version 3.3 (fixed-formula configuration search, null models, Bayesian comparison) | archived, not maintained |
 
 ## Version 3.6
