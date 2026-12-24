@@ -128,6 +128,13 @@ Read with the [erratum](publications/ERRATUM_v3.5.md) (sections 1–11).
 | [D: Donaldson Analytic Note (PDF)](publications/papers/pdf/donaldson_analytic.pdf) | Explicit closed-form G₂ ansatz on a K3-coassociative neck with 5-layer Wirtinger certificate | [10.5281/zenodo.20039065](https://doi.org/10.5281/zenodo.20039065) |
 | [E: Rank-1 Branched Adiabatic (PDF)](publications/papers/pdf/rank_one_branched_adiabatic.pdf) | Conditional analytic framework for the neck; the datum-level instantiation at D₀ is not realisable as posed ([erratum](publications/ERRATUM_v3.5.md), section 2) | [10.5281/zenodo.21215956](https://doi.org/10.5281/zenodo.21215956) |
 
+### Essays (2026)
+
+| Essay | Description | Links |
+|-------|-------------|-------|
+| *Arithmon: When Does Counting Become Physics?* | What separates agreement with measurement from explanation, with the dictionary of this framework as its case: two relations that each pass their own test jointly imply a W mass about 122 MeV below the 2026 reference. [Script](publications/validation/when_does_counting_become_physics/) | [PhilPapers](https://philpapers.org/rec/DELAWD-3) · Zenodo [10.5281/zenodo.25492802](https://doi.org/10.5281/zenodo.25492802) |
+| *1.56 Billion Ways to Predict the Universe?* | Companion essay on the public history of the same dictionary: its archive permits 1,560,674,304 formal recombinations of the 33 lines, and they supply just two W masses, both too low | [PhilPapers](https://philpapers.org/rec/DELBWU) · Zenodo [10.5281/zenodo.25572362](https://doi.org/10.5281/zenodo.25572362) |
+
 ---
 
 ## Current analytic scope
